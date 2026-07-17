@@ -12,6 +12,9 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Python virtual environment for the ML donor-ranking bridge — not
+    // app code, just bundles some vendored JS inside its site-packages.
+    "ml/venv/**",
   ]),
 ]);
 
